@@ -1,3 +1,7 @@
+v22.90.1
+- Home: Restore playlist shows only while there is a playlist to restore.
+- Home: Restore playlist is named correctly again in the kontell test builds of Kodi 23 from 2026-12-03 on, where its string moved.
+
 v22.90.0
 - A pre-release for Kodi 23, in development. Versions now follow Kodi's add-on numbering, where 22.90 comes before 23.
 - Synced with Estuary from Kodi 23's development branch. The home screen and Contuary widgets are unchanged.
